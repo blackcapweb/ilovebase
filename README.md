@@ -11,7 +11,7 @@ The first commit added a `read.me` file. There is no application code, and there
 Clone the repository:
 
 ```
-git clone https://github.com/blackcapeth/ilovebase.git
+git clone https://github.com/blackcapweb/ilovebase.git
 cd ilovebase
 ```
 
